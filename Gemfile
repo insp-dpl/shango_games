@@ -26,10 +26,28 @@ gem "stimulus-rails"
 #devise for authentication [https://rails-demos-n-deets-2023.herokuapp.com/demos/authentication]
 gem "devise"
 
+#apple SSO strategy for devise [https://github.com/nhosoya/omniauth-apple]
+gem "omniauth-apple"
+
+# faraday for making HTTP requests [https://lostisland.github.io/faraday/#/getting-started/quick-start]
+gem "faraday"
+
+# frozen_string_literal: true
+
+source "https://rubygems.org"
+
+gem "paypal-server-sdk", "~> 1.0.0"
+
+gem "rackup", "~> 2.1"
 
 
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 gem "jbuilder"
+
+#stripe for payment processing [https://github.com/stripe/stripe-ruby]
+gem "stripe"
+
+# Use Active Job with the que adapter [
 
 # Use Redis adapter to run Action Cable in production
 # gem "redis", ">= 4.0.1"
