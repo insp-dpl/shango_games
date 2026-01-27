@@ -14,7 +14,7 @@ Devise.setup do |config|
   # confirmation, reset password and unlock tokens in the database.
   # Devise will use the `secret_key_base` as its `secret_key`
   # by default. You can change it below and use your own secret key.
-  # config.secret_key = '8f508c62e4c24e938a53a1108c2546d7bda376e68b7d40413c7575681fa1f5b8fa6f205a4bc87d38db24c383f02a1fc3937f0a657b0cb47ad2c0c3ffb2817f86'
+  # config.secret_key = 'a741ba7e7e16cb1c8ec34fe35f09ee92fea5a05ee40c3661b7fdae2b78b7b04f9de49968b6dcc51452f15a39d9ca4b9570d53d40c11d3444a3d9613b5f2b05a8'
 
   # ==> Controller configuration
   # Configure the parent class to the devise controllers.
@@ -126,7 +126,7 @@ Devise.setup do |config|
   config.stretches = Rails.env.test? ? 1 : 12
 
   # Set up a pepper to generate the hashed password.
-  # config.pepper = '100ff58db0527577c0cb496b4cf570e95d7c30a8fd3893352dc320e3638952b7cb610fac82fc006cc08812ec1ed6490d6d65522dbfbe73a87c64d21707ba49a8'
+  # config.pepper = '4606f3bc5e67de5c844c888921abe869967d86fd8ae8be4b96705cbacf808f81e39dafab88bd0218826bba193fdcdc75630fca916381d1d9b66bfec15b42c4e8'
 
   # Send a notification to the original email when the user's email is changed.
   # config.send_email_changed_notification = false

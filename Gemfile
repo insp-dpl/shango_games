@@ -32,11 +32,18 @@ gem "omniauth-apple"
 # faraday for making HTTP requests [https://lostisland.github.io/faraday/#/getting-started/quick-start]
 gem "faraday"
 
+# google sign-in integration [https://github.com/omniauth/omniauth-google-oauth2]
+gem "omniauth-google-oauth2"
+
+gem 'omniauth-rails_csrf_protection'
+
 # frozen_string_literal: true
 
 source "https://rubygems.org"
 
 gem "paypal-server-sdk", "~> 1.0.0"
+
+
 
 gem "rackup", "~> 2.1"
 

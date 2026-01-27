@@ -249,8 +249,16 @@ GEM
     omniauth-apple (1.4.0)
       json-jwt
       omniauth-oauth2
+    omniauth-google-oauth2 (1.2.1)
+      jwt (>= 2.9.2)
+      oauth2 (~> 2.0)
+      omniauth (~> 2.0)
+      omniauth-oauth2 (~> 1.8)
     omniauth-oauth2 (1.9.0)
       oauth2 (>= 2.0.2, < 3)
+      omniauth (~> 2.0)
+    omniauth-rails_csrf_protection (2.0.1)
+      actionpack (>= 4.2)
       omniauth (~> 2.0)
     orm_adapter (0.5.0)
     paypal-server-sdk (1.0.0)
@@ -401,6 +409,8 @@ DEPENDENCIES
   importmap-rails
   jbuilder
   omniauth-apple
+  omniauth-google-oauth2
+  omniauth-rails_csrf_protection
   paypal-server-sdk (~> 1.0.0)
   pg (~> 1.1)
   puma (>= 5.0)
